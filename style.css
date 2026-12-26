@@ -1,0 +1,71 @@
+:root{--ink:#17191c;--soft:#5b6168;--sky:#bfe3f3;--red:#c9281f;--line:#dfe3e6;--pad:clamp(20px,5vw,80px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.5 "Golos Text",system-ui,sans-serif;color:var(--ink);background:#fff}
+.hero{background:#ebebeb}
+img{display:block;max-width:100%;height:auto}
+h1,h2{font-family:"Dela Gothic One","Golos Text",sans-serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,52px)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+section{scroll-margin-top:20px}
+.top{position:absolute;z-index:2;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:22px var(--pad)}
+.top a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.name{font-family:"Dela Gothic One",sans-serif}
+.top nav{display:flex;gap:32px}
+.top nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 32px;border:0;border-radius:29px;background:var(--red);color:#fff;font:600 18px/1 "Golos Text",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:#a81f18}.btn:active{transform:scale(.97)}
+.hero{position:relative;min-height:min(100svh,1100px);display:flex;align-items:center;overflow:hidden}
+.hero picture{position:absolute;inset:0}
+.hero-img{width:100%;height:100%;object-fit:cover;object-position:right center;animation:unroll 1.1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes unroll{from{clip-path:inset(0 0 0 60%)}to{clip-path:inset(0)}}
+.hero-text{position:relative;padding:110px var(--pad) 60px;width:min(56%,860px)}
+h1{font-size:clamp(34px,3.9vw,72px);max-width:10.2em}
+.hero-text p{margin:22px 0 34px;font-size:clamp(18px,1.5vw,22px)}
+.props{display:grid;grid-template-columns:1.1fr 1fr;background:var(--sky);align-items:stretch}
+.props>img{width:100%;height:100%;object-fit:cover;min-height:560px}
+.props>div{padding:clamp(48px,7vw,110px) var(--pad);align-self:center}
+dl{margin-top:36px}
+dl div{display:flex;justify-content:space-between;gap:24px;padding:16px 0;border-top:1px solid rgb(23 25 28/.28)}
+dd{font-weight:600;text-align:right}
+.order{padding:clamp(64px,9vw,130px) var(--pad);max-width:1360px;margin:auto}
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);margin-top:44px;align-items:center}
+.view{overflow:hidden}
+.view img{width:100%;aspect-ratio:4/5;object-fit:cover}
+fieldset{border:0;padding:0;margin-bottom:34px;min-width:0}
+legend{font-weight:600;margin-bottom:14px;padding:0}
+.prints{display:grid;gap:4px}
+label{cursor:pointer}
+input{position:absolute;opacity:0}
+.prints label{display:flex;align-items:center;gap:16px;min-height:56px;border-bottom:1px solid var(--line)}
+.prints i{width:34px;height:34px;border-radius:50%;background:var(--c);border:1px solid rgb(0 0 0/.15);flex:none;transition:box-shadow .2s}
+.prints label:hover i{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--line)}
+.prints label:has(:checked){font-weight:600}
+.prints label:has(:checked) i{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--ink)}
+.packs{display:flex;gap:12px}
+.packs label{flex:1;display:grid;place-items:center;min-height:56px;border:1.5px solid var(--line);border-radius:28px;font-weight:600;transition:background .2s,color .2s}
+.packs label:hover{border-color:var(--ink)}
+.packs label:has(:checked){background:var(--ink);border-color:var(--ink);color:#fff}
+label:has(:focus-visible){outline:3px solid var(--red);outline-offset:3px}
+.sum{display:flex;align-items:baseline;gap:18px;margin-bottom:22px;color:var(--soft);flex-wrap:wrap}
+.sum output{font:400 44px/1 "Dela Gothic One",sans-serif;color:var(--ink)}
+.done{margin-top:18px;font-weight:500}
+footer{padding:28px var(--pad);border-top:1px solid var(--line);color:var(--soft);font-size:16px}
+@media(max-width:760px){
+ body{font-size:17px}
+ .top nav a:first-child{display:none}
+ .top{padding:12px var(--pad)}
+ .hero{display:block;min-height:0;padding-top:84px}
+ .hero picture{position:static;display:block}
+ .hero-img{height:auto;aspect-ratio:1/1}
+ .hero{display:flex;flex-direction:column;align-items:stretch}
+ .hero-text{order:-1;width:auto;padding:12px var(--pad) 8px}
+ .hero-text p{margin:14px 0 22px}
+ .btn{width:100%}
+ .props,.shop{grid-template-columns:minmax(0,1fr)}
+ .props>img{min-height:0;aspect-ratio:4/3}
+ .shop{margin-top:28px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.sum .rub{font:600 .86em/1 "Golos Text",sans-serif}

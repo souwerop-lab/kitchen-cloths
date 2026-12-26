@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Многоразовые салфетки в рулоне: образец страницы</title>
+<meta name="description" content="Многоразовые кухонные салфетки 25×25 см в рулоне. Образец страницы.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Golos+Text:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css?v=my4c6w8f">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="#top">Салфетки в рулоне</a>
+  <nav><a href="#props">Характеристики</a><a href="#order">Рисунки и цены</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <picture><source media="(max-width:760px)" srcset="assets/hero-m.jpg"><img class="hero-img" src="assets/hero.jpg" alt="Три рулона салфеток с рисунком овощей: голубой, розовый и песочный" width="1600" height="900"></picture>
+    <div class="hero-text">
+      <h1>Кухонные салфетки, которые служат не один раз</h1>
+      <p>Рулон вместо бумажных полотенец</p>
+      <a class="btn" href="#order">Выбрать рисунок</a>
+    </div>
+  </section>
+
+  <section class="props" id="props">
+    <img src="assets/wipe.jpg" alt="Рука вытирает воду со столешницы голубой салфеткой" width="1200" height="900" loading="lazy">
+    <div>
+      <h2>Впитывают воду, моют и вытирают насухо</h2>
+      <dl>
+        <div><dt>Размер</dt><dd>25×25 см</dd></div>
+        <div><dt>Материал</dt><dd>85% полиэстер</dd></div>
+        <div><dt>Уборка</dt><dd>сухая и влажная</dd></div>
+        <div><dt>Где пригодятся</dt><dd>кухня, ванная, офис</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <h2>Рисунки и цены</h2>
+    <div class="shop">
+      <div class="view"><img id="view" src="assets/p-blue.jpg" alt="Рулон: овощи на голубом" width="800" height="1000"></div>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>Рисунок</legend>
+          <div class="prints" id="prints"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Сколько рулонов</legend>
+          <div class="packs" id="packs"></div>
+        </fieldset>
+        <p class="sum"><output id="total">350 </output><span id="each">цена для примера</span></p>
+        <button class="btn" type="submit">Заказать</button>
+        <p class="done" id="done" role="status" hidden></p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><p>Образец страницы. Фотографии и цены для примера, заявки никуда не отправляются.</p></footer>
+<script src="main.js?v=my4c6w8f"></script>
+</body>
+</html>
